@@ -1,0 +1,70 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    background-color: #ffffff;
+}
+
+.bg-warning { background-color: #7bb439 !important; }
+.bg-primary { background-color: #6519ac !important; }
+.bg-secondary { background-color: #725673 !important; }
+
+.img-perro {
+    width: 140px; 
+    height: 200px;
+    border-radius: 20%;
+    object-fit: cover;
+    transition: all 0.3s ease; 
+}
+
+.header-verde {
+    background-color: #113347;
+    color: #f7f0f0;
+    font-size: 26px;
+    font-weight: bold;
+    padding: 12px 0;
+    letter-spacing: 0.5px;
+}
+
+.footer-verde {
+    background-color: #113347;
+    min-height: 50px;
+}
+
+p {
+    font-size: 13.5px;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.bg-primary p { color: #ffffff !important; }
+.bg-secondary p { color: #1a252f !important; }
+
+@media (min-width: 768px) {
+    .contenedor-principal {
+        min-height: 50vh; 
+    }
+}
+
+/* --- TAMAÑO TABLET (Medium) --- */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .container-textos-pc {
+        flex-grow: 1; 
+    }
+    .img-perro {
+        width: 180px; 
+        height: 180px;
+    }
+}
+
+@media (min-width: 992px) {
+    .container-textos-pc {
+        flex-grow: 0; 
+    }
+    .img-perro {
+        width: 240px; 
+        height: 240px;
+    }
+}
